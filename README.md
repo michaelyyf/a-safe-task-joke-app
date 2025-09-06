@@ -10,7 +10,7 @@ A small demo using Node.js + Express + SQLite. It loads jokes from the given jok
 ## Localise Node.js Setup
 ```bash
 # 1) Clone this repo (or copy files into a new folder)
-git clone <your-repo-url> jokes-app && cd jokes-app
+git clone https://github.com/michaelyyf/a-safe-task-joke-app.git jokes-app && cd jokes-app
 
 # 2) Install deps
 npm install
@@ -36,7 +36,7 @@ You can run the app in a Docker container for easy deployment and isolation.
 
 ```bash
 # 1) Clone this repo
-git clone <your-repo-url> jokes-app && cd jokes-app
+git clone https://github.com/michaelyyf/a-safe-task-joke-app.git jokes-app && cd jokes-app
 
 # 2) Build the Docker image
 docker build -t jokes-app .
